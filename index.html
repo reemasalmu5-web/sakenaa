@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سكينة — Sakina</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="eyebrow">SAKINA · سكينة</div>
+  <h1 class="brand">سكينة</h1>
+  <p class="subbrand">فضفض بما تشعر، وخلّها تواسيك وتطمّن قلبك بنور القرآن</p>
+
+  <div class="mishkat-wrap">
+    <div class="flame"></div>
+    <div class="mishkat">
+      <textarea id="feelingInput" placeholder="اكتب ما تشعر به الآن، بكلماتك الخاصة..." maxlength="2000"></textarea>
+    </div>
+  </div>
+
+  <button class="submit-btn" id="submitBtn">شاركني شعورك</button>
+  <p class="hint">لن يُنشئ الذكاء الاصطناعي أي آية — فقط يواسيك ويفهم شعورك</p>
+
+  <!-- حالة التحميل -->
+  <div class="loading" id="loadingBox">
+    <div class="loading-dot"></div>
+    <div class="loading-dot"></div>
+    <div class="loading-dot"></div>
+  </div>
+
+  <!-- حالة الخطأ -->
+  <div class="error-box" id="errorBox">
+    <p id="errorText"></p>
+  </div>
+
+  <!-- النتائج -->
+  <div class="results" id="resultsContainer"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
